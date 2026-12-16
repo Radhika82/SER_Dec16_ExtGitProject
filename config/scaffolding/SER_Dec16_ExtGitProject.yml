@@ -19,6 +19,10 @@ packages:
   gitUrl: https://github.com/karthikbm
   gitUsername: karthikbm
   gitBranch: main
+- name: JcPublicTools
+  wpmServer: https://packages.webmethods.io
+  wpmRegistry: public
+  wpmVersion: v2.1.0
 services:
 - serviceName: project.ser_dec16_extgit.integrations:DebugServiceRW
   packages:
