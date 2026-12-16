@@ -11,17 +11,18 @@
   <null name="replication_services"/>
   <record name="requires" javaclass="com.wm.util.Values">
     <value name="DivisionPackage">5.0</value>
+    <value name="SalesforceRestTest1011">1.0</value>
   </record>
   <null name="lazy_load_node_types"/>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">7</value>
+  <value name="build">8</value>
   <null name="description"/>
   <value name="created_date">16-12-2026 11:59:24 GMT</value>
   <null name="extendedProperties"/>
   <value name="target_server_version">12.1.0.0</value>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-12-16T12:03:10.72226208Z</value>
+  <value name="lastUpdated">2026-12-16T12:03:35.00401861Z</value>
   <value name="creator">Radhika Warrier</value>
 </Values>
