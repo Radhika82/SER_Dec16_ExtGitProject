@@ -7,6 +7,11 @@ packages:
   gitUrl: https://github.com/Radhika82
   gitUsername: Radhika82
   gitBranch: main
+- name: DivisionPackage
+  gitServerName: RW_GitPersonal_Sh
+  gitUrl: https://github.com/ArtiKhareNew
+  gitUsername: Radhika82
+  gitBranch: main
 services:
 - serviceName: project.ser_dec16_extgit.integrations:DebugServiceRW
   packages:
