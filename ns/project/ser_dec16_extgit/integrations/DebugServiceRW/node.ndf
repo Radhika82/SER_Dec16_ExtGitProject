@@ -45,9 +45,8 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">Radhika.Warrier@ibm.com</value>
-    <value name="createdDate">2026-12-16T12:02:03.865023167Z</value>
-    <value name="lastModifiedDate">2026-12-16T12:02:03.865023167Z</value>
+    <value name="lastModifiedBy">Radhika.Warrier@ibm.com</value>
+    <value name="lastModifiedDate">2026-12-16T12:18:32.537340687Z</value>
     <value name="displayName">DebugServiceRW</value>
     <value name="description"></value>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">
@@ -70,6 +69,35 @@
         <number name="lineNumberForDebug" type="Long">1</number>
         <null name="mapSet"/>
         <null name="outputMapSet"/>
+        <Boolean name="serviceReferenceResolved">true</Boolean>
+        <value name="nodePathForDebug">0</value>
+      </record>
+      <record name="/1" javaclass="com.wm.util.Values">
+        <null name="name"/>
+        <value name="itemType">PACKAGES</value>
+        <record name="serviceInfo" javaclass="com.wm.util.Values">
+          <value name="groupDisplayName">AddPublicService</value>
+          <value name="groupName">AddPublicService;6.0</value>
+          <null name="services"/>
+        </record>
+        <Boolean name="isProjectPackage">false</Boolean>
+        <record name="selectedRuntime" javaclass="com.wm.util.Values">
+          <value name="agentName">LOCAL</value>
+          <value name="displayName">LOCAL</value>
+          <value name="agentGroup">default</value>
+          <value name="executionPlaneType">local</value>
+        </record>
+        <Boolean name="xmlMapsetSupported">true</Boolean>
+        <record name="serviceName" javaclass="com.wm.util.Values">
+          <value name="description">addpublicService</value>
+          <value name="serviceName">AddPublicService:addpublicService</value>
+          <value name="displayName">addpublicService</value>
+          <value name="assetType">Flow Service</value>
+          <null name="nsName"/>
+          <value name="itemType">flowService</value>
+        </record>
+        <null name="outputMapSet"/>
+        <null name="mapSet"/>
       </record>
     </record>
     <value name="modifiedBy">Radhika.Warrier@ibm.com</value>
