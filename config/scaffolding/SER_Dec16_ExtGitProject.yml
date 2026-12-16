@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: SER_Dec16_ExtGitProject
+  gitServerName: RW_GitPersonal_Sh
+  gitUrl: https://github.com/Radhika82
+  gitUsername: Radhika82
+  gitBranch: main
