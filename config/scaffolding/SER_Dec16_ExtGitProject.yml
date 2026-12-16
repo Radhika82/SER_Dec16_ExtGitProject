@@ -23,6 +23,11 @@ packages:
   wpmServer: https://packages.webmethods.io
   wpmRegistry: public
   wpmVersion: v2.1.0
+- name: AddPublicService
+  gitServerName: RW_Gitlab_SH
+  gitUrl: https://gitlab.com/ArtiKhareGitlab
+  gitUsername: ArtiKhareGitlab
+  gitBranch: master
 services:
 - serviceName: project.ser_dec16_extgit.integrations:DebugServiceRW
   packages:
