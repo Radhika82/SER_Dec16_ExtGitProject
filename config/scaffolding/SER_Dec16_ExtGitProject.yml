@@ -7,3 +7,16 @@ packages:
   gitUrl: https://github.com/Radhika82
   gitUsername: Radhika82
   gitBranch: main
+services:
+- serviceName: project.ser_dec16_extgit.integrations:DebugServiceRW
+  packages:
+  - name: SER_Dec16_ExtGitProject
+    version: "1.0"
+- serviceName: pub.flow:debugLog
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1227
+- serviceName: project.ser_dec16_extgit.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: SER_Dec16_ExtGitProject
+    version: "1.0"
